@@ -3,4 +3,6 @@
 # testing requirements
 pytest>=9.1.1,<10.0.0
 requests>=2.34.0,<2.40.0
-httpx>=0.28.0,<0.30.0
+# Fijado exacto el 7-sep-2026. httpx 0.28 elimino el atajo `app=` del cliente y
+# el TestClient de starlette 0.27 revienta con TypeError: Client.__init__.
+httpx==0.27.2
